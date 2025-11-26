@@ -3,7 +3,7 @@ def fib_sum(n: int) -> int:
     a, b = 0, 1
     total = 0
     for i in range(n):
-        total += a          # add the current term to the sum
+        total += a         
         print(a, end=' ' if i < n - 1 else '\n')
         a, b = b, a + b
     return total
